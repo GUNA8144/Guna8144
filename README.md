@@ -13,8 +13,10 @@
 
 ### :bust_in_silhouette: Profile :
 
-Hello! I'm **Gunasekaran A**, a passionate **QA Engineer** based in **Chennai**, India. I specialize in **Manual & Automation Testing** and have a keen eye for delivering **bug-free software**.  
-I am currently working at **Xmedia Solutions** and actively expanding my skills in both **manual testing** and **test automation**.
+Software Test Engineer with 2.5+ Years of experience in Manual and Automation Testing across ERP, AI-Chatbot,
+E-Commerce, Web, and Mobile applications. Skilled in Selenium WebDriver, TestNG, Postman, Apache JMeter.
+Experienced in Agile Scrum environments, Jira, Test case Design, API Testing, Performance testing, defect
+management, and End-to-End quality Assurance
 
 ---
 
