@@ -53,7 +53,7 @@ management, and End-to-End quality Assurance
 
 ### 📞: Connect with Me
 
-- **Phone No**: [**91+999478326**9]
+- **Phone / WhatsApp**: [+91 9994783269](tel:+919994783269) | [WhatsApp](https://wa.me/919994783269)
 - **Email**: [gunasekaranathiyappan69@gmail.com](mailto:gunasekaranathiyappan69@gmail.com)  
 - **LinkedIn**: [Gunasekaran A](https://linkedin.com/in/gunasekaran8144)  
 - **GitHub**: [GUNA8144](https://github.com/GUNA8144)  
