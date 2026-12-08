@@ -14,10 +14,11 @@
 
 ### :bust_in_silhouette: Profile :
 
-Software Test Engineer with 2.5+ Years of experience in Manual and Automation Testing across ERP, AI-Chatbot,
-E-Commerce, Web, and Mobile applications. Skilled in Selenium WebDriver, TestNG, Postman, Apache JMeter.
-Experienced in Agile Scrum environments, Jira, Test case Design, API Testing, Performance testing, defect
-management, and End-to-End quality Assurance
+SoftwareTest Engineer with 2.5+ years of experience in Manual and Automation Testing across ERP,E-Commerce,AIChatbot,
+Web,andMobileapplications. Hands-onexperienceinFunctional, Regression, Smoke, Integration, End-to-End, and API Testing
+using Postman. Skilled in Selenium WebDriver, Java, TestNG, Maven, and Apache JMeter. Experienced in validating complex
+ERP business workflows,identifying defects, preparing test cases, and collaborating with development teams in Agile
+environments
 
 ---
 
